@@ -22,7 +22,7 @@ Menentukan algoritma yang tepat untuk menyelesaikan N-Queens Problem. N-Queens P
 </table>
 
 
-## Algoritma pada tiap kasus
+## Algoritma pada Tiap Kasus
 
 ### Normal (`normal-best.cpp`)
 
